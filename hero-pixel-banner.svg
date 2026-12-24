@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Ayyasy-Cell — TJKT Network Engineer Banner">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070c16" />
+      <stop offset="55%" stop-color="#0b1220" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+
+    
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#22d3ee" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <style>
+      .mono { font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace; }
+      .blink { animation: blink 1.2s steps(2, end) infinite; }
+      .blink-slow { animation: blink 2s steps(2, end) infinite; }
+      .blink-fast { animation: blink 0.6s steps(2, end) infinite; }
+      .float { animation: float 3s ease-in-out infinite; }
+      @keyframes blink { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+      @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    </style>
+  </defs>
+
+  
+  <rect x="3" y="3" width="1194" height="314" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2.5" />
+  <rect x="3" y="3" width="1194" height="314" rx="14" fill="url(#grid)" />
+
+  
+  <g>
+    <rect x="85" y="34" width="5" height="5" fill="#e2e8f0" class="blink-slow" />
+    <rect x="340" y="28" width="6" height="6" fill="#a855f7" class="blink" />
+    <rect x="520" y="42" width="5" height="5" fill="#22d3ee" class="blink-fast" />
+    <rect x="690" y="36" width="5" height="5" fill="#f59e0b" class="blink-slow" />
+    <rect x="875" y="32" width="6" height="6" fill="#3b82f6" class="blink" />
+    <rect x="1095" y="40" width="5" height="5" fill="#e2e8f0" class="blink-fast" />
+    <rect x="1125" y="28" width="4" height="4" fill="#a855f7" class="blink" />
+  </g>
+
+  
+  <g fill="#060b14">
+    <rect x="10" y="268" width="1180" height="44" />
+    <rect x="70" y="242" width="64" height="30" />
+    <rect x="90" y="252" width="6" height="6" fill="#f59e0b" opacity="0.7" />
+    <rect x="104" y="252" width="6" height="6" fill="#3b82f6" opacity="0.7" />
+
+    <rect x="210" y="250" width="70" height="22" />
+    <rect x="228" y="258" width="6" height="6" fill="#10b981" opacity="0.7" />
+
+    <rect x="380" y="236" width="66" height="36" />
+    <rect x="396" y="246" width="6" height="6" fill="#a855f7" opacity="0.7" />
+    <rect x="414" y="254" width="6" height="6" fill="#f59e0b" opacity="0.7" />
+
+    <rect x="520" y="248" width="78" height="24" />
+    <rect x="538" y="256" width="6" height="6" fill="#3b82f6" opacity="0.7" />
+
+    <rect x="690" y="254" width="72" height="18" />
+    <rect x="706" y="260" width="6" height="6" fill="#22d3ee" opacity="0.7" />
+  </g>
+
+  
+  <rect x="3" y="302" width="1194" height="3" fill="url(#borderGrad)" />
+
+  
+  <g transform="translate(56, 46)">
+    <rect x="0" y="0" width="290" height="30" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <rect x="12" y="10" width="10" height="10" rx="2" fill="#10b981" class="blink" />
+    <text x="32" y="19" class="mono" font-size="11.5" font-weight="700" fill="#94a3b8" letter-spacing="0.8">CLASS: SMK TJKT  •  NOC ONLINE</text>
+  </g>
+
+  
+  <g transform="translate(56, 118)">
+    <text x="0" y="0" class="mono" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="1">Ayyasy-Cell</text>
+    
+    <rect x="315" y="-34" width="16" height="38" fill="#3b82f6" class="blink" />
+
+    <text x="0" y="30" class="mono" font-size="15.5" font-weight="700" fill="#22d3ee">
+      Computer &amp; Network Engineering  |  LVL Advance
+    </text>
+    <text x="0" y="54" class="mono" font-size="13" fill="#94a3b8">
+      Vocational student focused on network infrastructure, Linux server, and FTTx.
+    </text>
+  </g>
+
+  
+  <g transform="translate(56, 200)" class="mono" font-size="11.5" font-weight="700">
+    
+    <rect x="0" y="0" width="168" height="34" rx="4" fill="#0f172a" stroke="#3b82f6" stroke-width="2" />
+    <text x="84" y="21" text-anchor="middle" fill="#60a5fa">CISCO &amp; MIKROTIK</text>
+
+    
+    <rect x="180" y="0" width="168" height="34" rx="4" fill="#0f172a" stroke="#a855f7" stroke-width="2" />
+    <text x="264" y="21" text-anchor="middle" fill="#c084fc">LINUX &amp; DEVOPS</text>
+
+    
+    <rect x="360" y="0" width="168" height="34" rx="4" fill="#0f172a" stroke="#10b981" stroke-width="2" />
+    <text x="444" y="21" text-anchor="middle" fill="#34d399">CYBER SECURITY</text>
+
+    
+    <rect x="540" y="0" width="168" height="34" rx="4" fill="#0f172a" stroke="#f59e0b" stroke-width="2" />
+    <text x="624" y="21" text-anchor="middle" fill="#fbbf24">FIBER OPTIC FTTx</text>
+  </g>
+
+  
+  <g transform="translate(790, 42)">
+    
+    <g class="float" transform="translate(245, 0)">
+      <rect x="13" y="0" width="10" height="4" fill="#3b82f6" />
+      <rect x="16" y="4" width="4" height="8" fill="#3b82f6" />
+      <rect x="6" y="12" width="24" height="18" fill="#a855f7" />
+      <rect x="10" y="16" width="16" height="10" fill="#0f172a" />
+      <rect x="12" y="19" width="4" height="4" fill="#10b981" class="blink" />
+      <rect x="20" y="19" width="4" height="4" fill="#10b981" class="blink" />
+      <rect x="10" y="30" width="16" height="10" fill="#3b82f6" />
+      <rect x="13" y="33" width="10" height="4" fill="#f59e0b" />
+    </g>
+
+    
+    <rect x="44" y="54" width="212" height="134" rx="4" fill="#1e293b" stroke="#334155" stroke-width="2" />
+    <rect x="56" y="66" width="188" height="108" fill="#070c16" />
+    
+    <rect x="64" y="72" width="6" height="6" fill="#ef4444" />
+    <rect x="74" y="72" width="6" height="6" fill="#f59e0b" />
+    <rect x="84" y="72" width="6" height="6" fill="#10b981" />
+    
+    <rect x="64" y="88" width="40" height="7" fill="#a855f7" />
+    <rect x="110" y="88" width="68" height="7" fill="#3b82f6" />
+    <rect x="184" y="88" width="32" height="7" fill="#10b981" />
+
+    <rect x="78" y="102" width="34" height="7" fill="#f59e0b" />
+    <rect x="118" y="102" width="84" height="7" fill="#94a3b8" />
+
+    <rect x="78" y="116" width="52" height="7" fill="#10b981" />
+    <rect x="136" y="116" width="76" height="7" fill="#3b82f6" />
+
+    <rect x="78" y="130" width="66" height="7" fill="#ef4444" />
+    <rect x="150" y="130" width="48" height="7" fill="#a855f7" />
+
+    <rect x="64" y="144" width="36" height="7" fill="#a855f7" />
+    <rect x="106" y="144" width="48" height="7" fill="#f59e0b" />
+    <rect x="160" y="144" width="10" height="7" fill="#10b981" class="blink-fast" />
+
+    
+    <rect x="132" y="188" width="36" height="14" fill="#334155" />
+    <rect x="112" y="200" width="76" height="6" fill="#475569" />
+
+    
+    <rect x="0" y="206" width="335" height="8" fill="#334155" />
+    <rect x="0" y="214" width="335" height="4" fill="#1e293b" />
+
+    
+    <rect x="18" y="182" width="22" height="24" fill="#f472b6" />
+    <rect x="22" y="170" width="14" height="12" fill="#10b981" />
+    <rect x="26" y="164" width="6" height="6" fill="#22d3ee" class="blink" />
+
+    
+    <rect x="82" y="202" width="128" height="4" fill="#64748b" />
+    <rect x="92" y="202" width="14" height="4" fill="#a855f7" />
+    <rect x="120" y="202" width="18" height="4" fill="#10b981" />
+    <rect x="152" y="202" width="16" height="4" fill="#f59e0b" />
+
+    
+    <rect x="268" y="178" width="28" height="28" fill="#b45309" />
+    <rect x="272" y="182" width="20" height="20" fill="#d97706" />
+    <rect x="296" y="184" width="8" height="16" fill="#d97706" />
+    <rect x="296" y="188" width="4" height="8" fill="#0b1220" />
+    <rect x="276" y="168" width="4" height="5" fill="#94a3b8" class="blink-slow" />
+    <rect x="284" y="164" width="4" height="5" fill="#94a3b8" class="blink" />
+  </g>
+</svg>
