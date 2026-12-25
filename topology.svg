@@ -1,75 +1,181 @@
-<svg width="850" height="260" viewBox="0 0 850 260" xmlns="GANTI_BAGIAN_INI">
+<svg width="900" height="310" viewBox="0 0 900 310" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <!-- Border & Accent Gradients (Matching Reference Chassis) -->
+    <linearGradient id="chassisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f2fe"/>
+      <stop offset="35%" stop-color="#4facfe"/>
+      <stop offset="70%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <linearGradient id="iconBoxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <linearGradient id="cardBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <linearGradient id="cardPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <linearGradient id="cardGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <linearGradient id="cardAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
     <style>
-      .bg { fill: #0d1117; rx: 12; stroke: #30363d; stroke-width: 1.5; }
-      .grid { stroke: #161b22; stroke-width: 1; }
-      .node-box { fill: #161b22; stroke: #58a6ff; stroke-width: 2; rx: 8; }
-      .node-router { fill: #161b22; stroke: #3fb950; stroke-width: 2.5; rx: 8; }
-      .title { fill: #c9d1d9; font-family: 'Segoe UI', monospace; font-size: 13px; font-weight: bold; text-anchor: middle; }
-      .sub { fill: #8b949e; font-family: 'Segoe UI', monospace; font-size: 10px; text-anchor: middle; }
-      .ip { fill: #58a6ff; font-family: monospace; font-size: 10px; text-anchor: middle; }
-      .wire { stroke: #30363d; stroke-width: 3; fill: none; }
-      .wire-active { stroke: #238636; stroke-width: 2; stroke-dasharray: 6,6; fill: none; animation: dash 1.5s linear infinite; }
-      .status-dot { fill: #3fb950; animation: pulse 1.5s infinite; }
-      @keyframes dash { to { stroke-dashoffset: -24; } }
-      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      .bg-main { fill: #070b12; }
+      .grid-line { stroke: #111827; stroke-width: 1; }
+      .header-bar { fill: #0a101a; stroke: #1e293b; stroke-width: 1; }
+      .screw { fill: #1e293b; stroke: #475569; stroke-width: 1; }
+      .screw-slot { stroke: #64748b; stroke-width: 1.2; }
+
+      .font-mono { font-family: 'Segoe UI', Consolas, monospace; }
+      .title-text { fill: #f1f5f9; font-size: 13px; font-weight: bold; }
+      .sub-text { fill: #94a3b8; font-size: 10.5px; }
+      .badge-text { font-size: 9.5px; font-weight: bold; }
+
+      /* Animations */
+      .wave-1 { animation: wavePulse 2s ease-in-out infinite; }
+      .wave-2 { animation: wavePulse 2s ease-in-out 0.4s infinite; }
+      @keyframes wavePulse {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 1; }
+      }
+
+      .port-blink-1 { animation: portBlink 1.2s infinite; }
+      .port-blink-2 { animation: portBlink 1.5s 0.3s infinite; }
+      .port-blink-3 { animation: portBlink 0.9s 0.6s infinite; }
+      @keyframes portBlink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.2; }
+      }
+
+      .flow-cyan { stroke: #00f2fe; stroke-width: 2; stroke-dasharray: 8,10; fill: none; animation: dashMove 1s linear infinite; }
+      .flow-purple { stroke: #a855f7; stroke-width: 2; stroke-dasharray: 8,10; fill: none; animation: dashMove 1.3s linear infinite; }
+      .flow-green { stroke: #10b981; stroke-width: 2; stroke-dasharray: 8,10; fill: none; animation: dashMove 1.1s linear infinite; }
+      .flow-amber { stroke: #f59e0b; stroke-width: 2; stroke-dasharray: 8,10; fill: none; animation: dashMove 1.4s linear infinite; }
+      .flow-reverse { stroke: #38bdf8; stroke-width: 1.5; stroke-dasharray: 5,12; fill: none; animation: dashRev 1.6s linear infinite; }
+
+      @keyframes dashMove { to { stroke-dashoffset: -36; } }
+      @keyframes dashRev { to { stroke-dashoffset: 34; } }
+
+      .status-online { animation: statusPulse 1.8s infinite; }
+      @keyframes statusPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
     </style>
   </defs>
 
-  <rect width="850" height="260" class="bg"/>
-  <path d="M0 50 H850 M0 100 H850 M0 150 H850 M0 200 H850 M150 0 V260 M300 0 V260 M450 0 V260 M600 0 V260 M750 0 V260" class="grid"/>
+  <!-- Outer Chassis Frame -->
+  <rect x="2" y="2" width="896" height="306" rx="14" class="bg-main" stroke="url(#chassisGrad)" stroke-width="2.5"/>
 
-  <circle cx="22" cy="20" r="5" fill="#ff5f56"/>
-  <circle cx="38" cy="20" r="5" fill="#ffbd2e"/>
-  <circle cx="54" cy="20" r="5" fill="#27c93f"/>
-  <text x="425" y="24" class="sub">LIVE NETWORK TOPOLOGY // TJKT INFRASTRUCTURE LAB</text>
+  <!-- Background Technical Grid -->
+  <g class="grid-line">
+    <path d="M40 42 V272 M80 42 V272 M120 42 V272 M160 42 V272 M200 42 V272 M240 42 V272 M280 42 V272 M320 42 V272 M360 42 V272 M400 42 V272 M440 42 V272 M480 42 V272 M520 42 V272 M560 42 V272 M600 42 V272 M640 42 V272 M680 42 V272 M720 42 V272 M760 42 V272 M800 42 V272 M840 42 V272"/>
+    <path d="M16 80 H884 M16 120 H884 M16 160 H884 M16 200 H884 M16 240 H884"/>
+  </g>
 
-  <line x1="150" y1="130" x2="290" y2="130" class="wire"/>
-  <line x1="150" y1="130" x2="290" y2="130" class="wire-active"/>
+  <!-- Corner Rack Screws -->
+  <g>
+    <circle cx="14" cy="14" r="4.5" class="screw"/><line x1="11" y1="11" x2="17" y2="17" class="screw-slot"/>
+    <circle cx="886" cy="14" r="4.5" class="screw"/><line x1="883" y1="17" x2="889" y2="11" class="screw-slot"/>
+    <circle cx="14" cy="296" r="4.5" class="screw"/><line x1="11" y1="299" x2="17" y2="293" class="screw-slot"/>
+    <circle cx="886" cy="296" r="4.5" class="screw"/><line x1="883" y1="293" x2="889" y2="299" class="screw-slot"/>
+  </g>
 
-  <line x1="410" y1="130" x2="530" y2="130" class="wire"/>
-  <line x1="410" y1="130" x2="530" y2="130" class="wire-active"/>
+  <!-- Top Rack Status Bar -->
+  <line x1="4" y1="40" x2="896" y2="40" stroke="#1e293b" stroke-width="1.2"/>
+  <circle cx="34" cy="21" r="4" fill="#10b981" class="status-online"/>
+  <circle cx="76" cy="21" r="4" fill="#00f2fe"/>
+  <circle cx="152" cy="21" r="4" fill="#f59e0b"/>
+  <circle cx="236" cy="21" r="4" fill="#a855f7"/>
+  <circle cx="332" cy="21" r="4" fill="#ef4444"/>
+  <text x="355" y="25" class="font-mono sub-text">CORE-GW // TJKT INFRASTRUCTURE TOPOLOGY</text>
 
-  <path d="M640 115 L710 75" class="wire"/>
-  <path d="M640 115 L710 75" class="wire-active"/>
+  <!-- Top Right Live Badge -->
+  <rect x="786" y="11" width="84" height="20" rx="5" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <circle cx="799" cy="21" r="3" fill="#34d399" class="status-online"/>
+  <text x="808" y="24.5" class="font-mono badge-text" fill="#6ee7b7">LINK: 10Gbps</text>
 
-  <path d="M640 145 L710 185" class="wire"/>
-  <path d="M640 145 L710 185" class="wire-active"/>
+  <!-- LEFT SIDE: Glowing Core Router Module (Matching Reference) -->
+  <rect x="26" y="96" width="112" height="112" rx="16" fill="url(#iconBoxGrad)" stroke="url(#chassisGrad)" stroke-width="2" filter="url(#neonGlow)"/>
 
-  <circle r="4" fill="#58a6ff">
-    <animateMotion dur="2s" repeatCount="indefinite" path="M150,130 L290,130 L410,130 L530,130 L640,115 L710,75"/>
-  </circle>
-  <circle r="4" fill="#3fb950">
-    <animateMotion dur="2.4s" repeatCount="indefinite" path="M710,185 L640,145 L530,130 L410,130 L290,130 L150,130"/>
-  </circle>
+  <!-- Router Antennas & Wi-Fi Waves -->
+  <line x1="58" y1="145" x2="50" y2="124" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="50" cy="122" r="3" fill="#f59e0b"/>
+  <line x1="106" y1="145" x2="114" y2="124" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="114" cy="122" r="3" fill="#10b981"/>
 
-  <rect x="40" y="95" width="110" height="70" class="node-box"/>
-  <circle cx="138" cy="107" r="4" class="status-dot"/>
-  <text x="95" y="125" class="title">WAN / ISP</text>
-  <text x="95" y="142" class="sub">Fiber Optic</text>
-  <text x="95" y="156" class="ip">eth1: DHCP</text>
+  <path d="M 67 128 Q 82 116 97 128" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" class="wave-1"/>
+  <path d="M 60 119 Q 82 102 104 119" fill="none" stroke="#00f2fe" stroke-width="2.5" stroke-linecap="round" class="wave-2"/>
+  <circle cx="82" cy="136" r="3" fill="#00f2fe"/>
 
-  <rect x="290" y="90" width="120" height="80" class="node-router"/>
-  <circle cx="398" cy="102" r="4" class="status-dot"/>
-  <text x="350" y="122" class="title">MikroTik</text>
-  <text x="350" y="139" class="sub">Core Router</text>
-  <text x="350" y="155" class="ip">192.168.10.1/24</text>
+  <!-- Router Chassis & RJ45 Ports -->
+  <rect x="46" y="145" width="72" height="26" rx="5" fill="#090d16" stroke="#00f2fe" stroke-width="2"/>
+  <!-- 4 LAN Ports + 1 WAN Port -->
+  <rect x="52" y="151" width="9" height="10" rx="1.5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <rect x="64" y="151" width="9" height="10" rx="1.5" fill="#1e293b" stroke="#a855f7" stroke-width="1.2"/>
+  <rect x="76" y="151" width="9" height="10" rx="1.5" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <rect x="88" y="151" width="9" height="10" rx="1.5" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <rect x="102" y="150" width="10" height="12" rx="1.5" fill="#0f172a" stroke="#00f2fe" stroke-width="1.5"/>
 
-  <rect x="530" y="95" width="110" height="70" class="node-box"/>
-  <circle cx="628" cy="107" r="4" class="status-dot"/>
-  <text x="585" y="125" class="title">Switch L2</text>
-  <text x="585" y="142" class="sub">VLAN Trunk</text>
-  <text x="585" y="156" class="ip">VLAN 10, 20</text>
+  <!-- Port LEDs & Patch Cables -->
+  <circle cx="56.5" cy="165" r="1.5" fill="#38bdf8" class="port-blink-1"/>
+  <circle cx="68.5" cy="165" r="1.5" fill="#a855f7" class="port-blink-2"/>
+  <circle cx="80.5" cy="165" r="1.5" fill="#10b981" class="port-blink-3"/>
+  <circle cx="92.5" cy="165" r="1.5" fill="#f59e0b" class="port-blink-1"/>
+  <line x1="56.5" y1="171" x2="56.5" y2="188" stroke="#38bdf8" stroke-width="1.8"/>
+  <line x1="80.5" y1="171" x2="80.5" y2="194" stroke="#a855f7" stroke-width="1.8"/>
+  <line x1="107" y1="171" x2="107" y2="191" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="3,2"/>
 
-  <rect x="710" y="45" width="110" height="65" class="node-box"/>
-  <circle cx="808" cy="57" r="4" class="status-dot"/>
-  <text x="765" y="73" class="title">Linux Server</text>
-  <text x="765" y="89" class="sub">Debian / Docker</text>
-  <text x="765" y="102" class="ip">.10.10</text>
+  <text x="82" y="224" text-anchor="middle" class="font-mono title-text">MIKROTIK CORE</text>
+  <text x="82" y="238" text-anchor="middle" class="font-mono sub-text">192.168.10.1/24</text>
 
-  <rect x="710" y="155" width="110" height="65" class="node-box"/>
-  <circle cx="808" cy="167" r="4" class="status-dot"/>
-  <text x="765" y="183" class="title">Client Workstation</text>
-  <text x="765" y="199" class="sub">Admin / Winbox</text>
-  <text x="765" y="212" class="ip">.20.50</text>
-</svg>
+  <!-- CENTER: Animated Packet Trunk & Bus Lines -->
+  <line x1="145" y1="152" x2="365" y2="152" stroke="#1e293b" stroke-width="3"/>
+  <line x1="145" y1="149" x2="365" y2="149" class="flow-cyan"/>
+  <line x1="145" y1="156" x2="365" y2="156" class="flow-reverse"/>
+
+  <!-- Latency / BGP Pill -->
+  <rect x="275" y="96" width="84" height="22" rx="5" fill="#0c192c" stroke="#0284c7" stroke-width="1"/>
+  <text x="317" y="110.5" text-anchor="middle" class="font-mono badge-text" fill="#38bdf8">PING: 0.4ms</text>
+
+  <rect x="275" y="186" width="84" height="22" rx="5" fill="#161028" stroke="#7e22ce" stroke-width="1"/>
+  <text x="317" y="200.5" text-anchor="middle" class="font-mono badge-text" fill="#c084fc">VLAN 802.1Q</text>
+
+  <!-- Vertical Distribution Bus -->
+  <line x1="382" y1="62" x2="382" y2="246" stroke="#334155" stroke-width="2" stroke-dasharray="4,4"/>
+
+  <!-- Branch Lines to 4 Topology Nodes -->
+  <path d="M 365 152 L 382 152 L 382 102 L 406 102" class="flow-cyan"/>
+  <path d="M 382 102 L 642 102" class="flow-purple"/>
+  <path d="M 365 152 L 382 152 L 382 204 L 406 204" class="flow-green"/>
+  <path d="M 382 204 L 642 204" class="flow-amber"/>
+
+  <!-- NODE 1 (Top-Left): WAN / ISP Fiber -->
+  <rect x="408" y="60" width="224" height="84" rx="10" fill="url(#cardBlue)" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="576" y="69" width="46" height="17" rx="4" fill="#0c4a6e" stroke="#38bdf8" stroke-width="0.8"/>
+  <text x="599" y="80.5" text-anchor="middle" class="font-mono badge-text" fill="#7dd3fc">ETH1</text>
+  <text x="422" y="83" class="font-mono title-text" fill="#38bdf8">WAN / ISP GATEWAY</text>
+  <text x="422" y="102" class="font-mono sub-text">Dual-WAN PCC Load Balance</text>
+  <rect x="422" y="114" width="66" height="18" rx="4" fill="#0f172a" stroke="#1e293b"/>
