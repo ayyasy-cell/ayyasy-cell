@@ -1,50 +1,83 @@
-![Header Banner](https://github.com)
+<p align="center">
+  <img src="https://githubusercontent.com" alt="Header Banner" />
+</p>
 
-### Hi there 👋, I'm Muhammad Yahya Ayyasy
+<h3 align="center">Hi there 👋, I'm Muhammad Yahya Ayyasy</h3>
+<p align="center">
+  <b>Network & System Administration Enthusiast (TJKT)</b><br/>
+  Focused on Computer Networking, Linux Server Administration, Routing & Switching, and Infrastructure Automation.
+</p>
 
-**Network & System Administration Enthusiast (TJKT)**  
-Passionate about computer networking, Linux server administration, network security, and infrastructure automation.
-
-🔭 **Currently exploring:** Network Automation with Python & Docker Containerization  
-🛠️ **Focus Areas:** Routing & Switching, Linux Server, Firewall Configuration, Virtualization  
-📫 **Connect with me:** [LinkedIn](https://linkedin.com) | [Email](mailto:emailkamu@gmail.com)
+<p align="center">
+  <img src="https://komarev.com" alt="Profile Views" />
+  <img src="https://shields.io" alt="Focus" />
+  <img src="https://shields.io" alt="TJKT" />
+</p>
 
 ---
 
-### 🌐 Featured Network & SysAdmin Labs
+### 🌐 Interactive Lab Topology
 
-| Lab / Project | Description | Tools & Tech |
+<p align="center">
+  <img src="https://githubusercontent.com" alt="Animated Network Topology" />
+</p>
+
+```bash
+ayyasy@tjkt-lab:~\$ traceroute -n 8.8.8.8
+ 1  192.168.10.1 (MikroTik-Core-Router)   0.412 ms
+ 2  10.10.10.1   (ISP-Fiber-Gateway)      2.185 ms
+ 3  8.8.8.8      (Google-Public-DNS)      9.640 ms  [STATUS: CONNECTED]
+```
+
+---
+
+### 🛠️ Network & Infrastructure Arsenal
+
+#### 📡 Networking & Security
+<p>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+#### 🖥️ Linux Server & Virtualization
+<p>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+#### ⚙️ Automation & Scripting
+<p>
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+---
+
+### 📂 Featured TJKT Lab Repositories
+
+| Lab / Project | Description | Technologies |
 | :--- | :--- | :--- |
-| **[MikroTik Load Balancing & Failover](https://github.com)** | Konfigurasi Dual WAN PCC Load Balancing dengan otomatis failover dan manajemen bandwidth. | MikroTik RouterOS, Winbox |
-| **[Enterprise VLAN & Inter-VLAN Routing](https://github.com)** | Simulasi segmentasi jaringan kantor multi-divisi menggunakan Router-on-a-Stick & DHCP Relay. | Cisco Packet Tracer, VLAN, OSPF |
-| **[Linux Web Server & Reverse Proxy](https://github.com)** | Deployment Nginx, SSL Let's Encrypt, dan hardening keamanan dasar pada Ubuntu Server. | Ubuntu Linux, Nginx, UFW, SSH |
-| **[Auto-Backup Config Script](https://github.com)** | Script otomatis untuk mencadangkan konfigurasi perangkat jaringan secara terjadwal. | Bash / Python, Cronjob |
+| **[MikroTik Dual-WAN Load Balancing](https://github.com)** | Konfigurasi PCC Load Balancing, Failover otomatis, dan manajemen bandwidth Queue Tree. | MikroTik RouterOS, Winbox |
+| **[Enterprise VLAN & Inter-VLAN](https://github.com)** | Segmentasi jaringan kantor multi-divisi menggunakan Router-on-a-Stick & DHCP Relay. | Cisco, VLAN 802.1Q, OSPF |
+| **[Debian Linux Server Deployment](https://github.com)** | Instalasi & konfigurasi DNS Server (Bind9), Web Server (Nginx), dan hardening SSH/UFW. | Debian 12, Nginx, Bind9 |
+| **[Router Config Auto-Backup](https://github.com)** | Script otomatisasi pencadangan file konfigurasi `.rsc` router ke server lokal via Cronjob. | Bash Script, SSH, Cron |
 
 ---
 
-### 🛠️ Core Skills & Tools
+### 📊 GitHub Activity & Contributions
 
-**Networking & Security**  
-![MikroTik](https://shields.io)
-![Cisco](https://shields.io)
-![Wireshark](https://shields.io)
+<p align="center">
+  <img src="https://vercel.app" height="165" />
+  <img src="https://herokuapp.com" height="165" />
+</p>
 
-**OS, Server & Virtualization**  
-![Linux](https://shields.io)
-![Ubuntu](https://shields.io)
-![Debian](https://shields.io)
-![Proxmox](https://shields.io)
-![Docker](https://shields.io)
-
-**Scripting & Monitoring**  
-![Bash Script](https://shields.io)
-![Python](https://shields.io)
-![Git](https://shields.io)
-
----
-
-### 📜 Certifications & Achievements
-*   *Contoh: MTCNA (MikroTik Certified Network Associate) - Tahun*
-*   *Contoh: Peserta LKS (Lomba Kompetensi Siswa) Bidang IT Network System Administration*
-
-![Tech Stack Banner](https://github.com)
+<p align="center">
+  <img src="https://githubusercontent.com" alt="Tech Stack Banner" />
+</p>
