@@ -93,3 +93,9 @@ I'm continuously improving through practical exercises, personal lab projects, t
 <p align="center">
   <em>Learn by building. Improve by troubleshooting. Grow through consistency.</em>
 </p>
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayyasy-cell/ayyasy-cell/main/footer.svg" alt="Ayyasy-Cell profile footer — network operations and infrastructure theme" width="100%" />
+</p>
