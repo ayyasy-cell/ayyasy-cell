@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ayyasy-cell">
+  <a href="https://github.com/ayyasy-cell?tab=repositories">
     <img src="https://img.shields.io/badge/Role-NetAdmin%20%26%20SysAdmin-0ea5e9?style=for-the-badge&logo=cisco&logoColor=white" alt="Role" />
   </a>
-  <a href="https://github.com/ayyasy-cell/ayyasy-cell">
+  <a href="https://github.com/ayyasy-cell">
     <img src="https://img.shields.io/badge/Focus-TJKT%20Infrastructure-10b981?style=for-the-badge&logo=linux&logoColor=white" alt="Focus" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=ayyasy-cell&style=for-the-badge&color=1e293b" alt="Profile Views" />
@@ -25,7 +25,7 @@
 ### 🌐 Interactive Lab Topology
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ayyasy-cell/ayyasy-cell/main/topology.svg?v=390d528" alt="Interactive Lab Topology" width="100%" />
+  <img src="https://raw.githubusercontent.com/ayyasy-cell/ayyasy-cell/main/topology.svg" alt="Interactive Lab Topology" width="100%" />
 </p>
 
 ```text
