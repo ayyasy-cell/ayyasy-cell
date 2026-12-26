@@ -4,7 +4,7 @@
 
 <h1 align="center">Muhammad Yahya Ayyasy</h1>
 <p align="center">
-  <b>TJKT Student • Network &amp; Linux System Administration Portfolio</b><br/>
+  <b>TJKT Student • Network &amp; System Administration Portfolio</b><br/>
   <sub>Routing &amp; Switching • VLAN &amp; Firewall Segmentation • Debian/Ubuntu Server • Automation</sub>
 </p>
 
@@ -18,14 +18,14 @@
   <img src="https://komarev.com/ghpvc/?username=ayyasy-cell&style=for-the-badge&color=1e293b" alt="Profile Views" />
 </p>
 
-> **Summary:** Membangun dan mendokumentasikan lab jaringan tersegmen, failover WAN, hardening firewall, serta layanan server Linux dengan pendekatan *reproducible config* dan *cli-first*.
+> **Summary:** Membangun dan mendokumentasikan lab jaringan tersegmen, failover WAN, hardening firewall fisik &amp; host, serta layanan server Linux dengan pendekatan *reproducible config* dan *cli-first*.
 
 ---
 
 ### 🌐 Interactive Lab Topology
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ayyasy-cell/ayyasy-cell/main/Topology.svg" alt="Interactive Lab Topology" width="100%" />
+  <img src="https://raw.githubusercontent.com/ayyasy-cell/ayyasy-cell/main/topology.svg" alt="Interactive Lab Topology" width="100%" />
 </p>
 
 ```text
